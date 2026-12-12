@@ -9,4 +9,6 @@ This document outlines an holonic, peer-to-peer social coordination protocol. It
 * Regenerate the planetary resource ecology, attaining widespread abundance
 * Remain viable across locations and through time, respecting the local and global boundary conditions of place and planet
 
+<figure><img src=".gitbook/assets/figure-loop.svg" alt="A loop of six steps: people publish their needs, shared needs set the reward, recipes link resources, prices count resources, stewards restore the commons, boundaries tune the incentives, and back to needs."><figcaption><p>The protocol at a glance. Chapters IV to IX each take one step of this loop.</p></figcaption></figure>
+
 To realise such a design without falling into the trap of reinventing the prevailing macroeconomic system, we must begin from a clean set of fundamental assumptions. To this end we adopt a tabula rasa approach, where we start by revising our assumptions about our relationship with the world.

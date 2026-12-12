@@ -26,13 +26,13 @@ Hodgson, proposes a world model subdivided in 12 categories.
 Transdisciplinary World Model
 {% endfile %}
 
-![](../.gitbook/assets/WorldModel.png)
+![Hodgson's transdisciplinary world model, in twelve categories](../.gitbook/assets/WorldModel.png)
 
 Barbara Marx Hubbard also uses 12 sector in her wheel of co-creation, with added focus on the human and cultural aspects of society.
 
 
 
-<figure><img src="https://www.kurzweilai.net/images/Wheel.jpg" alt=""><figcaption></figcaption></figure>
+![Barbara Marx Hubbard's wheel of co-creation](../.gitbook/assets/wheel-of-co-creation.jpg)
 
 The key factor is that these frameworks is that each category is to be interpreted as highly correlated to each other. A change in one has repercussions in all others, which need to be observed and taken into consideration in the regenerative design.
 

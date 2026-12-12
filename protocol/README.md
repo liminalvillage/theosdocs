@@ -11,4 +11,6 @@ With the advent of the internet, and with the latest advances in AI, complexity 
 
 The need for elected human representatives and centralised institutions is replaced with consent-based protocols which define how we conduct our relationships with one another and our environment. These new ‘economic’ protocols can be designed with different rules and explicitly defined objectives embedded into their architecture.
 
+<figure><img src=".gitbook/assets/figure-peers.svg" alt="Two diagrams. In the first, eight people are each joined only to a central hub. In the second, the same eight sit on a shared ring and are joined directly to one another."><figcaption><p>Today most coordination passes through central institutions. A protocol lets people coordinate directly, under rules each of them has consented to.</p></figcaption></figure>
+
 This living gitbook is a collective open-source proposal for one of such protocols, therefore any contribution to its definition and refinement is encouraged and welcome.
