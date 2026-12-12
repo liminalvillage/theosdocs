@@ -6,6 +6,8 @@ The profit motive is the main reward construct in the prevailing economic protoc
 
 In the proposed design, the self-interested profit motive is replaced with a well-defined incentive to serve one another’s needs. The aggregated information about geo-localised needs can be used as a parameter to steer a reward function, such that higher rewards will be assigned to those who fulfil the most prevalent needs first. In essence, the community publishing their needs are indirectly setting a needs-based incentive. The community is rewarding suppliers who fulfil their needs, instead of suppliers setting their own prices and profits for themselves.
 
+<figure><img src=".gitbook/assets/figure-reward.svg" alt="Three needs, shared by nine, five and two people. Beside each is its reward, drawn as a circle: largest for the need shared by nine, smallest for the need shared by two."><figcaption><p>The more widely a need is shared, the greater the reward for meeting it. The community sets the incentive, where today the supplier sets the price.</p></figcaption></figure>
+
 Following these rewards, producers emergently orient their behaviour towards the fulfilment of the community’s needs. This is similar to the way whereby people currently pursue profit, with the key difference being that the reward now encourages prosocial behaviour.
 
 By replacing profit with a prosocial reward, we remove perverse incentives which reward antisocial individual gain, rebalance the power relationship between people and producers, and realign one’s individual incentive with a measure of common good. This simply could not be achieved with the competitive price system and profit motive of the prevailing economy and monetary system.

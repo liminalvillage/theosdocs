@@ -18,7 +18,7 @@
 ## 12 SECTors <a href="#sectors" id="sectors"></a>
 
 * [Slicing the Pie](sectors/master.md)
-* [Community & Resilence](sectors/community-and-resilence.md)
+* [Community & Resilience](sectors/community-and-resilence.md)
 * [Governance & Institutions](sectors/governance-and-institutions.md)
 * [Economy & Wealth](sectors/economy-and-wealth.md)
 * [Habitat & Infrastructure](sectors/habitat-and-infrastructure.md)
