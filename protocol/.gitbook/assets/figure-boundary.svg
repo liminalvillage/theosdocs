@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 440 280" width="720" height="458" role="img">
+<title>A chart. Along the bottom, the share of a resource in use, up to a dashed line marked boundary. The curve of the incentive to regenerate stays low at first and climbs steeply as use nears the boundary.</title>
+<style>
+.ln, .ln2, .soft, .head { fill: none; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+.ln, .head-a, .node { stroke: #6a3fa6; }
+.ln2, .head-b, .node2 { stroke: #966e1e; }
+.soft, .head-s { stroke: #5a5172; stroke-width: 1.2; }
+.head { stroke-width: 1.5; }
+.thin { stroke-width: 1; opacity: 0.75; }
+.thick { stroke-width: 2; }
+.dash { stroke-dasharray: 1 5; }
+.node, .node2 { fill: #f8f4ea; stroke-width: 1.4; }
+.dot { fill: #6a3fa6; }
+.dot2 { fill: #966e1e; }
+.dot-s { fill: #5a5172; }
+.wash { fill: #6a3fa6; fill-opacity: 0.22; }
+.wash2 { fill: #966e1e; fill-opacity: 0.22; }
+text { font-family: "EB Garamond", Garamond, "Times New Roman", Times, serif; font-size: 15px; fill: #231c3a; }
+text.s { font-size: 13.5px; font-style: italic; fill: #4a4163; }
+text.mid { text-anchor: middle; }
+text.end { text-anchor: end; }
+</style>
+<rect x="-20" y="-20" width="440" height="280" rx="10" fill="#f8f4ea"/>
+<defs><marker id="fig-arrow-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2 1.5 8.5 5 2 8.5" class="head head-a"></path></marker><marker id="fig-arrow-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2 1.5 8.5 5 2 8.5" class="head head-b"></path></marker><marker id="fig-arrow-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2 1.5 8.5 5 2 8.5" class="head head-s"></path></marker></defs><line class="soft" x1="50" y1="198" x2="50" y2="42" marker-end="url(#fig-arrow-s)"></line><line class="soft" x1="50" y1="198" x2="384" y2="198" marker-end="url(#fig-arrow-s)"></line><line class="ln2 dash" x1="332" y1="36" x2="332" y2="198"></line><path class="ln thick" d="M50 184C200 180 296 150 324 46"></path><text x="40" y="26">incentive to regenerate</text><text class="mid" x="332" y="26">boundary</text><text class="mid" x="200" y="226">share of the resource in use</text>
+</svg>

@@ -10,6 +10,8 @@ The protocol serves as a trustworthy infrastructure for connecting people, commu
 
 Participants who engage in this new economy can trust in fair indirect reciprocity - that everyone else who participates will be bound by the same set of rules and be rewarded in the same manner for their contributions. Communities everywhere can nucleate alone but then merge when they are ready; and the contributions across communities will be fungible. By coming together around a protocol, a coordinated transition becomes possible with much greater breadth and speed.
 
+<figure><img src=".gitbook/assets/figure-holons.svg" alt="On the left, three separate circles, each holding a few people. On the right, the same three circles joined to one another inside one larger circle."><figcaption><p>Communities can begin on their own and join others when they are ready. Each stays whole while becoming part of something larger.</p></figcaption></figure>
+
 #### Realising the Transition
 
 A socio-economic transition is necessary to be able to preserve our planet and the precious life within it, including the human civilisation.
