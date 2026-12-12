@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: A pro-social protocol for people and planet
+  structure:
+    - type: space
+      key: space-1
+      title: A pro-social protocol for people and planet
+      path: protocol
+      default: true
+      content:
+        directory: ./protocol
