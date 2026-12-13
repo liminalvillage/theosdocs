@@ -1,9 +1,20 @@
+---
+description: >-
+  A price becomes the sum of what a thing took to make, counted down to energy and human time.
+---
+
 # Resource-Based Economy
 
-With the resource ecology available, we are able to replace market-based pricing with resource-based prices, where the value of any resource reflects what it costs to be produced. When a product is requested, its resource-based price is calculated. The values of its component resources are summed together, cascading through recipes until the most basic resources at the extremities of the food web. Here, the value graph is rooted in the most fundamental physical units like energy and human time.
+Food packets already list what is inside. A resource-based price is that list followed all the way down and added up.
+
+It would replace the market price. The value of a loaf is the value of its flour, water and yeast, and the value of the flour is that of its wheat and milling. The sum runs down through every recipe to the basic resources, rooted in energy and human time.
 
 <figure><img src=".gitbook/assets/figure-price.svg" alt="The price of a loaf at the top is joined to flour, water and yeast beneath it. Each of those is joined in turn to two roots at the bottom: energy and human time."><figcaption><p>A resource-based price is the sum of a thing's parts, followed down through every recipe to energy and human time.</p></figcaption></figure>
 
-Since the value of every resource is directly equal to the sum of the values of its constituent resources, prices come to reflect the true costs of production. Thus, a fair-trade economy is established, free from profits, economic rents and speculation which seep into market-based prices.
+Prices then reflect the true cost of production. Trade is fair, free of profit, rent and speculation.
 
-Resource-based pricing enables us to directly relate all of our economic activity to its impact on the resource base. Since resource-based prices are not measured in dollars, but rather physical units, economising on price directly implies economising on resources. Cradle-to-cradle life-cycle costs, from production to end-of-life can also be traced and included in the prices of goods the moment they are created. Moreover, the needs-based incentive gives the resource ecology no incentive to produce surplus to what is needed.  Sustainability and a circular economy becomes an emergent consequence of the protocol.
+These prices are in physical units, where today's are in dollars. The cheapest loaf is the one that took the least energy, material and time, so saving on price saves resources. Life-cycle costs, from cradle to cradle, can be traced and included the moment a good is created.
+
+Rewards follow needs, so when nine households ask for bread, a tenth loaf earns nothing. Sustainability and a circular economy would follow from the rules themselves.
+
+The loaf is priced. The field is still short of what it gave, and the next rule is about putting it back.

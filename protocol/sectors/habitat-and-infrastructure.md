@@ -5,27 +5,33 @@ description: >-
 
 # Habitat & Infrastructure
 
-Homes, streets, pipes, power lines and networks are the longest-lived things an economy makes. Today they are built where the return is highest, which is rarely where the need is greatest, and at the end of their use most of their material becomes rubble.
+Homes, streets, pipes and power lines are the longest-lived things an economy makes. Today they are built where the return is highest, rarely where the need is greatest, and most of their material ends as rubble.
 
 ## How THΞOS helps
 
 ### Built where it is needed
 
-Needs for shelter, warmth, transport and connection are published with their location like any other. Aggregated, they show where housing, a water main or a network link is most lacking, and the reward for providing it is highest there.
+Needs for shelter, warmth, transport and connection are published with their place. Together they show where a roof or a water main is most lacking, and the reward for providing it is highest there.
 
 ### A building is a recipe
 
-A house is described by what it is made of: a roof and a base, each made of components, and each of those of materials, energy and hours of work. Its price is the sum of these and covers its whole life, from construction to what becomes of it at the end. Designs that last, can be repaired and need little energy to run cost less in these terms.
+A house is materials, energy and hours of work. Its price is their sum over its whole life, including what becomes of it at the end. A house that lasts, can be repaired and needs little energy costs less.
+
+Recipes are open, so a design that works in one place can be adapted elsewhere to the materials found nearby.
 
 <figure><img src="../.gitbook/assets/figure-cradle.svg" alt="Above, a straight line: take, make, use, waste. Below, a closed loop: make, use, recover, match, and back to make."><figcaption><p>A building that can be taken apart is a store of materials. At the end of its use, its parts are matched to the next thing that needs them.</p></figcaption></figure>
 
 ### Materials and land stay in the commons
 
-Land and materials are allocated for as long as they are in use and return to the common pool afterwards. A building keeps a record of what is in it, so its beams, glass and copper can be matched to a new use when it comes down.
+A demolished house is rubble. The same house with a list of its parts is a warehouse.
 
-### Local materials, shared designs
+Land and materials are allocated while in use and return to the common pool afterwards. A building keeps a record of its parts, so beams, glass and copper can be matched to a new use.
 
-The resource ecology shows which materials are available nearby. Recipes are open, so a design that works in one place can be reused elsewhere and adapted to the materials found there.
+## Build this first
+
+**Materials Passport.** Someone is taking a shed down, and someone nearby needs roof tiles. The passport is a few photos and a short list of what a building, a renovation or a yard pile holds: beams, tiles and windows, with sizes and neighbourhood. Its parts are matched to the roof and repair requests on the [Needs Board](community-and-resilence.md), and the exact address goes only to the person matched. A builder checks anything that bears weight, and nothing that may hold asbestos or lead is listed until someone qualified has cleared it. It is a recipe read backwards, from the building to its parts.
+
+Not built yet: [how to start](../the-invitation.md).
 
 ## Where it meets other sectors
 

@@ -1,19 +1,24 @@
+---
+description: >-
+  No one has to wait for everyone: a community can begin alone and join the others when it is ready.
+---
+
 # The Transition
 
-This gitbook describes a protocol-based economic system which could be used as a leverage point for addressing looming ecological and social challenges. Widespread adoption of a novel social coordination protocol which achieves the stated objectives would induce a systemic impact with enormous benefits for social and environmental wellbeing.
+The internet began as separate networks. They became one by agreeing on how to talk to each other, and each went on running itself.
 
-The proposed protocol, provides a viable path to recover from the degraded state of human economic activities, by guiding it back towards prosocial coordination, regenerating abundance and the fulfilment of wellbeing, while restoring harmony between people and the planet.
-
-This transition system is familiar enough to the global economy that anyone who agrees with the proposed economic rules can opt in when ready. It enables a piecewise, smooth transition without having to isolate oneself from society.
-
-The protocol serves as a trustworthy infrastructure for connecting people, communities, foundations and sustainability initiatives together in a new economic grid where fair trade, wellbeing, prosociality and regeneration are the basis.
-
-Participants who engage in this new economy can trust in fair indirect reciprocity - that everyone else who participates will be bound by the same set of rules and be rewarded in the same manner for their contributions. Communities everywhere can nucleate alone but then merge when they are ready; and the contributions across communities will be fungible. By coming together around a protocol, a coordinated transition becomes possible with much greater breadth and speed.
+Communities could join up in the same way. Each would start alone and merge with others when ready. A holon is a whole that is also a part, and that is the word inside this project's name.
 
 <figure><img src=".gitbook/assets/figure-holons.svg" alt="On the left, three separate circles, each holding a few people. On the right, the same three circles joined to one another inside one larger circle."><figcaption><p>Communities can begin on their own and join others when they are ready. Each stays whole while becoming part of something larger.</p></figcaption></figure>
 
-#### Realising the Transition
+When a second village joins the first, both are bound by the same rules and rewarded in the same way, so each can trust that what it gives will come back, if not always from the same hands. What the baker earns in one village would be good in the next.
 
-A socio-economic transition is necessary to be able to preserve our planet and the precious life within it, including the human civilisation.
+Nothing has to be torn down first. The protocol is familiar enough that anyone who agrees with its rules could opt in when ready, piece by piece, without leaving society. It would be trustworthy infrastructure linking people, communities, foundations and sustainability initiatives, with solutions shared and reusable everywhere. Coordinated this way, a transition gains breadth and speed.
 
-Novel economic protocols, rethought  in the interconnected age and built upon the newfound possibilities offered by the world wide web and the emergent technologies, might be one of the  catalysing factors for the transition to the next stage in human social coordination. There is much  work to be done for the emergent social change to manifest in real communities around the globe. If you are willing to commit resources to co-create and bring this new economic paradigm to life, you are invited to join this endeavour and become an active catalyst of change. All [forms of capitals](http://www.appleseedpermaculture.com/8-forms-of-capital/) to sustain and accelerate this endeavour are welcome.
+### Realising the Transition
+
+A transition is necessary to preserve the planet and the life on it, ourselves included. This protocol could be one leverage point among several: widely adopted, it would bring large benefits to people and planet, and open a path back to prosocial coordination, abundance and wellbeing.
+
+Much work remains before any of this is real in a community. Some questions are still open, among them what a reward is paid in, and what happens at a shared well when half its households stay outside. If you are willing to commit resources, you are invited to join, and an open question is a good place to begin. All [forms of capital](http://www.appleseedpermaculture.com/8-forms-of-capital/) are welcome, from money and materials to knowledge and culture.
+
+Much of that work is small enough to start this week, and the last chapter says where.

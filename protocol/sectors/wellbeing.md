@@ -5,31 +5,33 @@ description: >-
 
 # Health & Wellbeing
 
-Wellbeing is one of the protocol's four objectives: to fulfil psycho-physiological needs for all humans. Most of what keeps people well lies outside medicine, in food, water, shelter, clean air and belonging, and those are what the rest of the protocol is concerned with.
+Meeting the needs of body and mind, for all humans, is one of the protocol's four objectives. Most of what keeps people well lies outside medicine: food, shelter, belonging, and water and air kept clean by limits on waste.
 
 ## How THΞOS helps
 
 ### Needs of body and mind
 
-A need can be for a meal or a medicine, and equally for company, rest or care. All of them can be published, and together they show a community how well it is and what it lacks.
+A need can be for a meal or a medicine, and equally for company, rest or care. Together they show a community what it lacks.
 
 ### Care is rewarded like any other work
 
-Looking after children, the old and the sick answers some of the most widely shared needs there are, and much of that work is unpaid today. Under a needs-based incentive it earns reward in the same way as any other need met.
+A grandmother who minds three children does work that appears in no account today. Here it would answer three published needs, and be rewarded for each.
 
 ### Care goes where it is missing
 
-Needs are published with their place, so it is plain where a midwife, a clinic or a counsellor is lacking. The reward is highest where the need is most widely felt, which draws care towards the places that have least of it.
+Needs are published with their place, so it is plain where a midwife or a clinic is lacking. The more households ask, the greater the reward for going there.
 
 ### Nothing to gain from illness
 
-Resource-based prices leave no margin on a medicine or a treatment, and there is no incentive to supply more than is needed. A provider's reward comes from the need being met.
-
-### A healthy place to live
-
-Boundaries on waste streams and the regeneration of water, soil and air remove causes of illness at their source.
+Resource-based prices leave no margin on a medicine or a treatment. A provider is rewarded when the need is met, so nothing is gained by supplying more.
 
 <figure><img src="../.gitbook/assets/figure-loop.svg" alt="A loop of six steps: people publish their needs, shared needs set the reward, recipes link resources, prices count resources, stewards restore the commons, boundaries tune the incentives, and back to needs."><figcaption><p>Wellbeing is where the loop begins and what it returns to: needs published, met, and met again within what the planet can bear.</p></figcaption></figure>
+
+## Build this first
+
+**Care Rota.** Someone needs a lift to the clinic on Tuesday, and someone else is free that morning. Requests such as a meal, a visit or a lift go privately to a coordinator, along with the hours volunteers offer, and the rota pairs them and reminds both. The [Needs Board](community-and-resilence.md) shows only how many requests are open. Names stay with the coordinator and medical decisions with a health worker. Each confirmed visit reaches the [Contribution Ledger](economy-and-wealth.md) as hours given, without saying to whom.
+
+Not built yet: [how to start](../the-invitation.md).
 
 ## Where it meets other sectors
 

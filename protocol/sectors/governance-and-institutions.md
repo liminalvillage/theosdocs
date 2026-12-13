@@ -5,31 +5,35 @@ description: >-
 
 # Governance & Institutions
 
-Governance today is handed to representatives and central institutions. Decisions are taken far from the places where they land, they follow electoral and budget cycles more than ecological ones, and those affected mostly learn of them afterwards.
+A village that agrees in spring how low its well may go does not need an emergency meeting in August. Most decisions today are taken further away, by representatives and central institutions, on electoral and budget cycles more than ecological ones. Those affected often learn of them afterwards.
 
 ## How THΞOS helps
 
 ### Consent takes the place of representation
 
-The protocol's rules are written down, open source and the same for everyone. Opting in is the act of consent: a person, a community or an organisation joins when it agrees with the rules and not before. Because every participant is bound by the same rules and rewarded in the same way, each can trust the others without an authority standing between them.
+The protocol's rules are written down, open source and the same for everyone. Opting in is the act of consent: a person, community or organisation joins when it agrees, and not before. Bound and rewarded by the same rules, participants can trust one another without an authority between them.
+
+Nothing has to be abolished first: foundations, municipalities and cooperatives can opt in for part of what they do and add more later.
 
 <figure><img src="../.gitbook/assets/figure-peers.svg" alt="Two diagrams. In the first, eight people are each joined only to a central hub. In the second, the same eight sit on a shared ring and are joined directly to one another."><figcaption><p>Institutions route decisions through a centre. Under a protocol, participants deal with one another directly, bound by rules each of them has accepted.</p></figcaption></figure>
 
 ### Resources are governed as commons
 
-Land, water, materials and the other resources people share are held as commons. Nobody owns them outright; people earn the right to allocate them for a time, and are rewarded for looking after them. This is the commons as a managed system, with stewards and rules, as opposed to open access where no rules apply.
+Land, water and materials are held as commons. Nobody owns them outright. People earn the right to allocate them for a time, and are rewarded for looking after them. A commons has stewards and rules; open access has neither.
 
 ### Targets and boundaries are set by consensus
 
-Participants set targets and boundaries together, in any sector, through a distributed consensus mechanism: how much of an aquifer may be drawn, how much carbon may be emitted, how much of a forest stays standing. Once a boundary is agreed, the protocol realigns incentives for the whole group so that it steers away from the limit. Governance acts before a boundary is crossed and does not have to write the report afterwards.
+Participants would set limits together, in any sector, through a distributed consensus mechanism: how low a well may go, how much carbon may be emitted, how much of a forest stays standing. Once a boundary is agreed, incentives shift for the whole group, so that it steers away before crossing.
 
 ### Each scale decides what belongs to it
 
-Boundaries are local as well as global. A watershed's limits concern those who live from it; the atmosphere's concern everyone. A holonic protocol lets each community govern what is its own and take part in governing what it shares with others.
+A watershed's limits concern those who live from it; the atmosphere's concern everyone. Each community governs what is its own and takes part in governing what it shares.
 
-### Institutions can join as they are
+## Build this first
 
-Nothing has to be abolished first. Foundations, municipalities, cooperatives and initiatives can opt in for part of what they do and extend that part over time, alongside their existing obligations.
+**Consent Round.** For any group that shares a well, a woodland or a budget and must agree a limit. One member puts the proposal in a sentence, and each of the others answers consent, concern or objection. The round keeps a dated record: what was agreed, the limit as a number, and any objection still open. That number is a boundary set by consent, and it becomes the reserve line in the [Well Log](water-availability.md) and the limit in the [Limit Gauge](climate-change-intensity.md).
+
+Not built yet: [how to start](../the-invitation.md).
 
 ## Where it meets other sectors
 

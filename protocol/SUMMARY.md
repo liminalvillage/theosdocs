@@ -14,6 +14,7 @@
 * [Regeneration](regeneration.md)
 * [Planetary Boundaries](planetary-boundaries.md)
 * [The Transition](the-transition.md)
+* [The Invitation](the-invitation.md)
 
 ## 12 SECTors <a href="#sectors" id="sectors"></a>
 

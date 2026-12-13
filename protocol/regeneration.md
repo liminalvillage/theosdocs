@@ -1,11 +1,22 @@
+---
+description: >-
+  Resources are borrowed from a common pool, and refilling the pool is rewarded work.
+---
+
 # Regeneration
 
-In the prevailing economic system, the resource base is only considered valuable insofar as it can be exploited to feed consumption. A system which aims for widespread abundance must move beyond sustainable exploitation of resources towards planet-wide regeneration of the ecological resource base. In order to achieve this, the mechanisms for degradation must first be addressed, and then a new mechanism for regeneration introduced.
+A library book is yours for three weeks and still belongs to everyone. A library with no librarian and no return dates would be open access, and its shelves would empty. With them it is a commons.
 
-In a private-property based system or an open-access system, individuals look out for themselves at the expense of the group. When resources are considered scarce, individuals race to exploit their desired share of resources before they miss out, degrading the resource base in the process. This process is called the ‘tragedy of open-access’, commonly mislabeled as the ‘tragedy of the commons’. The commons is in fact an ecologically viable alternative to the ‘market’ for collectively managing and allocating resources, as opposed to open-access where no management system applies.
+Today the resource base is valued only as something to exploit. Under private property or open access, scarcity starts a race: each person takes their share before it is gone, and the base degrades. This is the "tragedy of open access", often mislabelled the tragedy of the commons. The commons is a viable alternative to the market for managing and allocating resources.
 
-In order to avoid this scarcity-fueled race to the bottom, we assert the primacy of the commons. The concept of private-property ownership and exchange of exclusion rights on goods gives way to stewardship and allocation rights for managing the shared common pool resources. People do not individually ‘own’ resources but rather, earn rights to allocate them from the commons for a time.
+So the commons comes first. Ownership and exclusion rights give way to stewardship and allocation rights. People would earn the right to allocate a field, a well or a tonne of copper for a time.
 
-Effective stewardship is rewarded with a regeneration incentive, targeted at regenerating the resource commons. Every resource maintains a reserve, and a corresponding reserve ratio which describes the percentage of resources withheld from its total available resource pool. The regeneration incentive is computed from the reserve ratio and then used to encourage the reserve’s replenishment via natural and augmented processes, starting from the fundamental resources and the carrying capacity of the planetary base. Resources can only be extracted to fulfill needs if the resource base has been regenerated to increase its carrying capacity to a sufficient level.
+Abundance asks for more than careful exploitation. It asks for regeneration. An operating system lends memory to a program and takes it back. It cannot make more. A field, looked after, can.
+
+Every resource keeps a reserve. Its reserve ratio is the share withheld from the pool. From that ratio the protocol would compute a regeneration incentive, which rewards stewards for refilling the reserve, by letting nature do it or by helping it along. The basic resources come first, within what the planet can carry.
+
+Nothing is extracted unless the base has regenerated enough. Wheat is drawn only from a field that has recovered enough to give it.
 
 <figure><img src=".gitbook/assets/figure-reserve.svg" alt="A round pool. Its upper part is free to allocate; its lower part is filled in and marked as the reserve, held back. An arrow marked regeneration refills the reserve."><figcaption><p>Every resource keeps part of its pool in reserve. Stewards are rewarded for refilling it, and nothing is drawn unless the base has recovered.</p></figcaption></figure>
+
+A reserve needs a line to be measured against, and people have to agree where that line is.

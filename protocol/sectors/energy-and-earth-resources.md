@@ -5,27 +5,33 @@ description: >-
 
 # Energy & Earth Resources
 
-Energy and materials are the base of the resource ecology: follow any recipe far enough and it ends in them. Fossil fuels and virgin ores are cheap today because their price leaves out what their extraction and their waste cost everyone else.
+Follow any recipe far enough and it ends in energy and materials. Fossil fuels and virgin ores are cheap today because their price leaves out what extraction and waste cost everyone else.
 
 ## How THΞOS helps
 
 ### Energy is the measure
 
-Resource-based prices are rooted in energy and human time. The energy a thing took to make is part of its price by definition, so using less of it is always the cheaper choice.
+The energy a thing took is part of its price, so using less costs less.
 
 ### Every material keeps a reserve
 
-Each resource has a reserve and a reserve ratio. For what the earth renews, the regeneration incentive rewards letting it renew. For metals and minerals, which the earth does not renew on any human timescale, refilling the pool means recovering what is already in circulation.
+For what the earth renews, the regeneration incentive rewards letting it renew. Copper does not grow back. The only way to refill its reserve is to recover what already sits in walls, cables and motors.
 
 ### Extraction slows as limits near
 
-As a resource or a waste stream approaches its boundary, the protocol modulates its reserve ratio and its effective price climbs. Virgin material becomes the costly option and recovered material the cheap one.
+As a resource or a waste stream nears its boundary, its price climbs. Recovered material becomes the cheap option.
 
 <figure><img src="../.gitbook/assets/figure-cradle.svg" alt="Above, a straight line: take, make, use, waste. Below, a closed loop: make, use, recover, match, and back to make."><figcaption><p>A line ends in waste. In a loop, what one process leaves over is matched to another that needs it.</p></figcaption></figure>
 
 ### Materials are tracked and matched
 
-Products are registered with what they contain, so that at the end of their use their materials can be matched to the next process that needs them.
+Products are registered with what they contain, so their materials can be matched to the next process that needs them.
+
+## Build this first
+
+**Energy Count.** A household or workshop on a small panel, a generator or a woodpile lists what it runs, such as a lamp or a pump, the hours each is used and the fuel burned. The count returns its daily energy in one unit, largest use first, and an estimate of whether the supply covers it. One unit for lamp, pump and stove is energy used as the common measure, and the figures feed the [Open Price Tag](business-and-trade.md) and the [Limit Gauge](climate-change-intensity.md).
+
+Not built yet: [how to start](../the-invitation.md).
 
 ## Where it meets other sectors
 

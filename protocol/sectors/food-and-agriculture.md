@@ -5,27 +5,33 @@ description: >-
 
 # Food & Agriculture
 
-Food is the first need and the oldest economy: the food web itself. Today a large share of what is grown is never eaten, soils are worn thin to keep yields up, and growers have little say over the price of what they grow.
+Food is the first need and the oldest economy. Today a large share of what is grown is never eaten, soils are worn thin to keep yields up, and growers have little say over their prices.
 
 ## How THΞOS helps
 
 ### Grown for the people who need it
 
-Needs for food are published with their place. Growers see what is wanted nearby and in what quantity, and are rewarded for meeting it. Since there is no reward for surplus, less is grown only to be thrown away.
+Growers see what is wanted nearby and how much, and are rewarded for meeting it. A surplus earns nothing, so less is grown only to be thrown away.
 
 ### From the loaf back to the field
 
-The proposal's own example is a recipe: one loaf of bread is 320 g of flour, 375 ml of water and 2 g of yeast, and flour is wheat and milling. Every request for bread passes down this chain to the field. Because the chain is visible, a village can see that its flour travels a long way and that a local mill would have work.
+One loaf of bread is 320 g of flour, 375 ml of water and 2 g of yeast, and flour is wheat and milling. Every request for bread passes down this chain to the field, and a village can see how far its flour travels. The missing mill shows on the map as work waiting for someone.
 
 <figure><img src="../.gitbook/assets/figure-recipes.svg" alt="A tree. One loaf of bread branches into 320 grams of flour, 375 millilitres of water and 2 grams of yeast. Flour branches again into wheat and milling, and the other branches continue."><figcaption><p>A recipe names what a thing is made of, in physical units. Requesting a loaf requests its flour, and the flour its wheat and milling.</p></figcaption></figure>
 
 ### Farming that rebuilds is rewarded
 
-Soil, water and the life of a farm are resources with reserves. A regeneration incentive rewards practices that build them up: cover crops, compost, trees among the crops, grazing that lets pasture recover. A harvest is drawn from land that has regained the capacity to give it.
+Soil and water are resources with reserves. A regeneration incentive rewards what builds them up: cover crops, compost, grazing that lets pasture recover. A harvest is drawn only from land that has recovered.
 
 ### A price that counts what went in
 
-The price of food is what went into it: land, water, energy and hours. Food grown nearby, in season and with few inputs tends to cost less in these terms than food that is not, which is often not so today.
+The price of food is the land, water, energy and hours it took, so food grown nearby and in season would tend to cost less.
+
+## Build this first
+
+**Recipe Tree.** For a community kitchen, a bakery or a group of growers. In go a food people have asked for on the [Needs Board](community-and-resilence.md), its recipe, and a list of who grows or makes what nearby. Out comes the tree of ingredients in physical units, multiplied by the number of requests, with a mark on each one that has no source nearby. This is the third step, recipes linking resources, and the tree feeds the [Open Price Tag](business-and-trade.md).
+
+Not built yet: [how to start](../the-invitation.md).
 
 ## Where it meets other sectors
 
