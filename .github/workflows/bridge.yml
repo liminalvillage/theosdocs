@@ -1,0 +1,52 @@
+# Carries claims, builds, blockers and accepted proposals from the issues of
+# this repository into the THΞOS holon, answers each issue, and has the site
+# rebuilt. The program and its rules live in liminalvillage/theos:
+# scripts/bridge.mjs and src/lib/work/bridge.js.
+name: Bridge
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+# One at a time. Each run works everything out again, so one waiting run is enough.
+concurrency:
+  group: bridge
+  cancel-in-progress: false
+
+jobs:
+  bridge:
+    # Off until the bridge has its key: set the variable BRIDGE to "on".
+    if: vars.BRIDGE == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: liminalvillage/theos
+          ref: main
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+        with:
+          version: 10.33.2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      # What people write in issues reaches the program only through GitHub's
+      # API, never through this file.
+      - run: node scripts/bridge.mjs --write ${{ github.event_name == 'schedule' && '--rebuild' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          THEOS_HOLON: holon_pzgrdvjwaeacvqxcmmyvdt8z49ehes
+          SITE_URL: https://www.theos.io
+          STEWARDS: ${{ vars.STEWARDS }}
+          HOLOSPHERE_NSEC: ${{ secrets.BRIDGE_NSEC }}
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
